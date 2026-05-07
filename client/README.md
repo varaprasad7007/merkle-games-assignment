@@ -75,28 +75,58 @@ bun run preview
 Check out the [deployment documentation](https://nuxt.com/docs/getting-started/deployment) for more information.
 
 
-### Starting the Frontend
+A Nuxt 4 application for browsing and viewing game details using the Merkle Games REST API.
 
-Navigate to the client folder and install dependencies:
+## Tech Stack
+
+- Nuxt 4
+- Vue 3
+- TypeScript
+- SCSS
+- Vitest
+
+## Project Structure
+
+/server -> Games API
+/client -> Nuxt frontend application
+
+## Frontend Setup
+
+Navigate to the client folder:
+
+```
+cd client
+
 ```
 npm install
-```
 
-Start development server:
+Start the frontend development server:
+
 ```
 npm run dev
 
-App will spin in the localhost:3000
+Frontend will run on:
 
-### Starting the Frontend
+http://localhost:3000
 
-Navigate to the server folder and install dependencies:
-```
+Backend Setup
+
+Navigate to the server folder:
+
+cd server
+
+Install dependencies:
+
 npm install
-```
 
-Start development server:
-```
+Start the backend server:
+
 npm run dev
 
-App will spin in the localhost:8000
+http://localhost:8000
+
+Additional Documentation
+
+For implementation details, architecture decisions, and development notes, refer to:
+
+Documentation.md
