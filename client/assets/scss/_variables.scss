@@ -1,0 +1,38 @@
+$color-primary: #8a2be2;
+$color-primary-dark: #6a1b9a;
+$color-secondary: #00d2ff;
+$color-background: #0f0f13;
+$color-surface: #1e1e24;
+$color-surface-hover: #2a2a35;
+$color-text: #e0e0e0;
+$color-text-muted: #9e9e9e;
+$color-border: #333;
+$color-error: #ff5252;
+$color-success: #69f0ae;
+
+// Typography values
+$font-family-base: 'Inter', system-ui, -apple-system, sans-serif;
+$font-weight-regular: 400;
+$font-weight-medium: 500;
+$font-weight-bold: 700;
+
+// Breakpoints values
+$bp-mobile: 576px;
+$bp-tablet: 768px;
+$bp-desktop: 1024px;
+$bp-large: 1200px;
+
+// Spacing values
+$spacing-xs: 4px;
+$spacing-sm: 8px;
+$spacing-md: 16px;
+$spacing-lg: 24px;
+$spacing-xl: 32px;
+$spacing-xxl: 48px;
+
+// Other values
+$border-radius: 12px;
+$border-radius-sm: 8px;
+$transition-speed: 0.3s;
+$box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+$box-shadow-hover: 0 8px 30px rgba(138, 43, 226, 0.3);
